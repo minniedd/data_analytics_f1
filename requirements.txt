@@ -1,0 +1,6 @@
+pandas
+numpy
+matplotlib
+plotly
+fastf1
+jupyterlab
